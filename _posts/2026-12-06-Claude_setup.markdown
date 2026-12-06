@@ -70,7 +70,7 @@ Then launch "claude code"
 claude --settings settings.json
 ```
 
-*Notes*
+**Notes**
 
 - Sometimes in _auto mode_ bash classifier times-out. Behavior is more stable when _auto mode_ is disabled.
 
