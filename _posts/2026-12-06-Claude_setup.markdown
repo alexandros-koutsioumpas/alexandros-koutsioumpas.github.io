@@ -35,7 +35,7 @@ export OLLAMA_KV_CACHE=q8_0
 export OLLAMA_CONTEXT_LENGTH=131072
 ```
 
-Then create a file named "setting.json" in the directory where you actually going to work, with the following contents:
+Then create a file named "settings.json" in the directory where you actually going to work, with the following contents:
 
 ```json
 {
