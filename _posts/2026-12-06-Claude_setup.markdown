@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Local Claude code setup on a Mac with 32Gb+ RAM"
+title:  "Local Claude code setup on a Mac with 32GB+ RAM"
 date:   2026-12-06 08:00:20 +0200
 categories: jekyll update
 ---
@@ -27,7 +27,7 @@ Then install _claude code_
 curl -fsSL https://claude.ai/install.sh | bash
 ```
 
-Set some important _Ollama_ environement variables (note that we set the context length to 128k, this can be reduced or incresed depending on available unified memory).
+Set some important _Ollama_ environement variables (note that we set the context length to 128k, this can be reduced or increased depending on available unified memory).
 
 ```bash
 export OLLAMA_FLASH_ATTENTION=1
@@ -74,9 +74,9 @@ claude --settings settings.json
 
 - Sometimes in _auto mode_ bash classifier times-out. Behavior is more stable when _auto mode_ is disabled.
 
-- With 128k context window the unified memory needed never exceeds 28-30Gb thus inference goes smootly on 48Gb unified memory machines.
+- With 128k context window the unified memory never exceeds 28-30GB, thus inference goes smoothly on 48GB unified memory machines.
 
-- As an example, a single prompt request for a 3-body simulation Python code took ~90 minutes to complete on an M4 Pro with 48Gb of RAM.
+- As an example, a single prompt request for a 3-body simulation Python code took ~90 minutes to complete on an M4 Pro with 48GB of RAM.
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Slow Monday.. playing around with Claude, the three-body problem and Scriabin... https://t.co/Ma4Ut8kXd4</p>&mdash; Alexandros Koutsioumpas (@a_koutsioubas) <a href="https://x.com/a_koutsioubas/status/2127387083509772600?ref_src=twsrc%5Etfw">November 30, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
