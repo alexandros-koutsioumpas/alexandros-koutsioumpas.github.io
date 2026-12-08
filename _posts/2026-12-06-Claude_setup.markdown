@@ -76,12 +76,12 @@ claude --settings settings.json
 
 - With 128k context window the unified memory never exceeds 28-30GB, thus inference goes smoothly on 48GB unified memory machines.
 
-- As an example, a single prompt request for a 3-body simulation Python code took ~90 minutes to complete on an M4 Pro with 48GB of RAM.
+- As an example, a single prompt request for a 3-body simulation Python code took ~45 minutes to complete on an M4 Pro with 48GB of RAM.
 
 <blockquote class="twitter-tweet"><p lang="en" dir="ltr">Slow Monday.. playing around with Claude, the three-body problem and Scriabin... https://t.co/Ma4Ut8kXd4</p>&mdash; Alexandros Koutsioumpas (@a_koutsioubas) <a href="https://x.com/a_koutsioubas/status/2127387083509772600?ref_src=twsrc%5Etfw">November 30, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
-
+- On machines with less unified memory one may try to use quantized models available in *Ollama* model library, however the quality of generated code and overall responses falls dramatically after some point.
 
 
 
