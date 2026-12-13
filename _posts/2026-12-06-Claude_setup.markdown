@@ -49,7 +49,7 @@ Then create a file named "settings.json" in the directory where you actually goi
     "ANTHROPIC_DEFAULT_FABLE_MODEL": "qwen3.8:27b-mlx",
     "ANTHROPIC_DEFAULT_HAIKU_MODEL": "qwen3.8:27b-mlx",
     "ANTHROPIC_CODE_SUBAGENT_MODEL": "qwen3.8:27b-mlx",
-    "CLAUDE_CODE_MAX_CONTENT_TOKENS": "131072",
+    "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "131072",
     "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "131072",
     "CLAUDE_CODE_EFFORT_LEVEL": "low",
     "CLAUDE_CODE_ATTRIBUTION_HEADER": "0",
