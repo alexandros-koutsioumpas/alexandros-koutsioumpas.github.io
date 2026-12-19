@@ -35,7 +35,7 @@ https://t.co/V0oK7mvvUD</p>&mdash; Paris Aslanidis (@parisaslanidis) <a href="ht
 
 και max sequence length = 1024. Το training διαρκεί ~25epochs και ακολουθεί ένα cosine decay schedule. Το training loss μειώνεται με το training time με αναμενόμενο ρυθμό, ενω το validation loss φταίνει σε μια minumum με τιμή ~3.5 στα 10 epochs. Μετά τα 10 epochs το validation loss αρχίζει να ανεβαίνει, ένδειξη overfitting λόγω μικρού corpus. Απο εκεί και πέρα το μοντέλο αρχίζει ουσιαστικά να αποστηθίζει κομμάτια του corpus και επομένως κρατάμε το checkpoint στα 10 epochs για το τελικό μοντέλο.
 
-<img src="{{site.baseurl}}/assets/eleni_loss.jpg" alt="training" width="600"/>
+<img src="{{site.baseurl}}/assets/eleni_loss.jpg" alt="training" width="750"/>
 
 ## Ενδεικτικό Output
 
