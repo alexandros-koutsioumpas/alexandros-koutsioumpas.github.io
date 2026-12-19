@@ -93,5 +93,7 @@ pip install transformers datasets sentencepiece torch
 
 Αν το χρησιμοποιήσετε και έχετε κάποιο ενδιαφέρον/χιουμοριστικού χαρακτήρα inference, μοιραστείτε το output κάτω από το παρακάτω post στο *Twitter*, όχι X :) ..
 
+<blockquote class="twitter-tweet"><p lang="el" dir="ltr">Νέο πείραμα ονόματι eleniGPT, γεννήτρια κοινοβουλευτικού λόγου στη Καθαρεύουσα... tinyLM (354M παραμέτρων) εκπαιδευμένο αποκλειστικά με το υπέροχο corpus Ελένη του @parisaslanidis .. λεπτομέρειες εδώ: https://t.co/6l9naEAKtA</p>&mdash; Alexandros Koutsioumpas (@a_koutsioubas) <a href="https://x.com/a_koutsioubas/status/2134369483976569323?ref_src=twsrc%5Etfw">December 19, 2026</a></blockquote>
+<script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
  
