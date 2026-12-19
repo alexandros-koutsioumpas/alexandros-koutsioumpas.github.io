@@ -23,7 +23,7 @@ https://t.co/V0oK7mvvUD</p>&mdash; Paris Aslanidis (@parisaslanidis) <a href="ht
 
 - Με ένα απλό ```Python``` script κατέβασα το dataset από το huggingface και αφαίρεσα πίνακες και λίστες ονομάτων από το τέλος των πρακτικών των συνεδριάσεων. Το τελικό αποτέλεσμα είναι ένα αρχείο ~1.5 GB text.
 
-- Κατόπιν χρησιμοποιώντας το [sentencepice](https://github.com/google/sentencepiece) παράγωε ~50k tokens με βάση το corpus. Με βάση αυτό το tokenization το συνολικό corpus αντιστοιχεί σε περίπου 156M tokens από το οποίο ένα μικρό κομμάτι διαχωρίζεται και αποτελεί το validation set. Ο κύριος όγκος του corpus είναι το training set.
+- Κατόπιν χρησιμοποιώντας το [sentencepice](https://github.com/google/sentencepiece) παράγω ~50k tokens με βάση το corpus. Με βάση αυτό το tokenization το συνολικό corpus αντιστοιχεί σε περίπου 156M tokens από το οποίο ένα μικρό κομμάτι διαχωρίζεται και αποτελεί το validation set. Ο κύριος όγκος του corpus είναι το training set.
 
 - Ακολούθως χρησιμοποιώντας ως βάση το project [nanoGPT](https://github.com/karpathy/nanoGPT) εκπαιδεύουμε ένα [GPT-2 equivalent](https://doi.org/10.48550/arXiv.2005.14165) base model το οποίο μπορεί να κάνει μόνο συμπλήρωση κειμένου, με τα εξης χαρακτηριστικά: 
 
