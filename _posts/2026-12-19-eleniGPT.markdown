@@ -16,7 +16,7 @@ categories: jekyll update
 https://t.co/V0oK7mvvUD</p>&mdash; Paris Aslanidis (@parisaslanidis) <a href="https://x.com/parisaslanidis/status/2121166203582369828?ref_src=twsrc%5Etfw">November 13, 2026</a></blockquote>
 <script async src="https://platform.x.com/widgets.js" charset="utf-8"></script>
 
-Καθώς είχα έτοιμο τον κώδικα από το προγηγούμενο project, όταν βρήκα λίγο χρόνο είπα να εκτελέσω το πείραμα και εκπαίδευσα ένα GTP2-like μοντέλο συμπλήρωσης κειμένου (completion-only) χρησιμοποιώντας μια NVidia GPU RTX 4090 για ~20 ώρες. Το τελικό μοντέλο διατίθεται ελεύθερα στο [Hugging Face]().
+Καθώς είχα έτοιμο τον κώδικα από το προγηγούμενο project, όταν βρήκα λίγο χρόνο είπα να εκτελέσω το πείραμα και εκπαίδευσα ένα GTP2-like μοντέλο συμπλήρωσης κειμένου (completion-only) χρησιμοποιώντας μια NVidia GPU RTX 4090 για ~20 ώρες. Το τελικό μοντέλο διατίθεται ελεύθερα στο [Hugging Face](https://huggingface.co/ShipBuilding/eleniGPT).
 
 ## Τεχνικές λεπτομέρειες Dataset/Training
 
@@ -63,6 +63,7 @@ https://t.co/V0oK7mvvUD</p>&mdash; Paris Aslanidis (@parisaslanidis) <a href="ht
 
 ---
 ---
+
 
 ## Μερικές γενικές παρατηρήσεις:
 
